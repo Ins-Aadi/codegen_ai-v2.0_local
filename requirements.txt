@@ -1,0 +1,11 @@
+ollama
+faster-whisper
+piper-tts
+requests
+selenium>=4.20
+SpeechRecognition
+PyAudio
+sounddevice
+soundfile
+AppOpener
+Send2Trash
